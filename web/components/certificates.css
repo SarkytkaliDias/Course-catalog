@@ -1,0 +1,84 @@
+.certEntry,
+.certActions,
+.certMeta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.certEntry {
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px 0;
+  width: 100%;
+  min-width: 0;
+}
+.certEntry:last-child {
+  padding-bottom: 0;
+}
+.certEntry h3 {
+  font-size: 16px;
+  font-weight: 680;
+  letter-spacing: -0.25px;
+  margin: 0;
+}
+.certMeta {
+  min-width: 0;
+  flex: 1 1 235px;
+  gap: 13px;
+}
+.certMeta p,
+.certMeta code {
+  font-size: 13px;
+  color: var(--soft);
+  margin: 4px 0 0;
+}
+.certMeta code {
+  font-size: 12px;
+}
+.certEmblem {
+  background: #fdf3dc;
+  border: 1px solid #f5e1b4;
+  color: #9a6610;
+  width: 44px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  flex: none;
+}
+.certActions {
+  flex-wrap: wrap;
+}
+.certEntry .textlink {
+  font-size: 14px;
+  gap: 5px;
+}
+.certEntry .btn {
+  font-size: 13px;
+  padding: 10px 13px;
+}
+.compactCert {
+  padding: 16px;
+  border: 1px solid #ded7fa;
+  border-radius: 16px;
+  background: #f4f2ff;
+  margin: 18px 0;
+}
+.revokedMark {
+  font-size: 13px;
+  border-radius: 9px;
+  padding: 5px 10px;
+  background: #ffedee;
+  color: #a72737;
+}
+@media (max-width: 540px) {
+  .certActions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .certEntry .btn {
+    padding: 10px;
+  }
+}

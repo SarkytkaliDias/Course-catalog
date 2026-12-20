@@ -1,0 +1,242 @@
+[
+  {
+    "id": "anime-sakuga",
+    "title": "Anime Animation & Sakuga",
+    "level": "intermediate",
+    "description": "Stage a hand-drawn leap from rough poses to a clean two-second loop. Use a timing chart to direct the eye, then judge weight, speed and clarity at playback speed. Deliver a short pencil test and its annotated exposure sheet.",
+    "resource": "https://docs.krita.org/en/user_manual/animation.html",
+    "lessons": [
+      {
+        "title": "Pose the action",
+        "idea": "A strong silhouette reveals the direction of a jump even without facial detail.",
+        "practice": "Sketch a crouch, a stretched takeoff and a soft landing. Fill each pose with black and separate any overlapping limbs."
+      },
+      {
+        "title": "Spacing and acceleration",
+        "idea": "At a fixed frame rate, larger gaps between successive drawings create faster apparent motion.",
+        "practice": "Plot the hips on an arc. Place five marks close together at the apex and spread them toward the ground. Play both versions."
+      },
+      {
+        "title": "Impact and follow-through",
+        "idea": "Different parts of the body settle at different times. A delayed sleeve can make a sudden stop feel heavier.",
+        "practice": "Hold the landing for two frames. Add a trailing sleeve, then compare the loop with and without the extra motion."
+      }
+    ]
+  },
+  {
+    "id": "ai-filmmaking",
+    "title": "AI Filmmaking",
+    "level": "intermediate",
+    "description": "Direct a micro-short about a missed train using your own assets. Plan an emotional beat, lock continuity across generated shots and assemble a rough cut with documented rights and provenance. No paid generation is required.",
+    "resource": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+    "lessons": [
+      {
+        "title": "From premise to beats",
+        "idea": "A character wants something, an obstacle appears, and a choice changes the situation.",
+        "practice": "Write three shots without dialogue. Make the passing train visible before showing the character deciding to walk."
+      },
+      {
+        "title": "Lock a continuity sheet",
+        "idea": "Repeat a few visual anchors to keep independently generated shots in the same world.",
+        "practice": "Record wardrobe, light direction and camera side. Sketch the first and last frames with the same red bag."
+      },
+      {
+        "title": "Review an ethical rough cut",
+        "idea": "A convincing cut needs both visual continuity and a clear record of how each asset was obtained.",
+        "practice": "Assemble three stills. Flag a direction mismatch and log ownership, permission and any synthetic elements in a shot list."
+      }
+    ]
+  },
+  {
+    "id": "ai-video",
+    "title": "AI Video Generation & Prompt Engineering",
+    "level": "intermediate",
+    "description": "Turn a creative brief into a sequence of reproducible video prompts. Separate camera movement from subject motion, evaluate alternate takes with a rubric and document a repeatable workflow using your own reference art.",
+    "resource": "https://ai.google.dev/gemini-api/docs/video",
+    "lessons": [
+      {
+        "title": "Structure a shot prompt",
+        "idea": "An action, a setting and a camera instruction give a reviewer three independent things to check.",
+        "practice": "Describe a paper boat drifting past a pier in one locked wide shot. Add one lighting cue and remove contradictory verbs."
+      },
+      {
+        "title": "Isolate one variable",
+        "idea": "Changing several instructions at once hides which change improved a take.",
+        "practice": "Keep the boat and lighting fixed. Replace the locked shot with a slow pan and compare how long the boat stays in frame."
+      },
+      {
+        "title": "Score temporal consistency",
+        "idea": "The first frame alone cannot reveal changes in shape or sudden jumps in motion.",
+        "practice": "Inspect start, middle and end frames. Score shape stability, action and camera compliance from zero to two."
+      }
+    ]
+  },
+  {
+    "id": "character-design",
+    "title": "Character Design",
+    "level": "beginner",
+    "description": "Design an original travelling cartographer for a small game. Develop a recognizable silhouette, test a limited palette and draw a consistent turnaround that another artist could use. Finish with a compact expression sheet.",
+    "resource": "https://docs.krita.org/en/user_manual.html",
+    "lessons": [
+      {
+        "title": "Read the silhouette",
+        "idea": "Large shapes communicate occupation and attitude before the viewer sees a face.",
+        "practice": "Draw six small silhouettes. Give each a different map case or backpack and pick the clearest at thumbnail size."
+      },
+      {
+        "title": "Color and focal points",
+        "idea": "A small high-contrast accent attracts attention when most colors share a similar value.",
+        "practice": "Limit the outfit to three values. Put the strongest contrast near the face and check a grayscale version."
+      },
+      {
+        "title": "Build a turnaround",
+        "idea": "Horizontal guides keep proportions consistent as a character rotates.",
+        "practice": "Align eyes, elbows and boots across front, side and back views. Add two expressions without moving the jaw hinge."
+      }
+    ]
+  },
+  {
+    "id": "digital-art",
+    "title": "Digital Art Fundamentals",
+    "level": "beginner",
+    "description": "Paint a still life from a photograph you take yourself. Break complex subjects into simple volumes, group values and control edges to guide attention. Export a finished study alongside a grayscale process sheet.",
+    "resource": "https://www.youtube.com/channel/UCkIccKaHDGA8lYVmUerLhag",
+    "lessons": [
+      {
+        "title": "Block in the big shapes",
+        "idea": "A bounding box sets the height and width before small contours distract you.",
+        "practice": "Place a pear beside a cup. Sketch their shared box, then compare the negative space between them with your photo."
+      },
+      {
+        "title": "Group light and shadow",
+        "idea": "One clear light source splits a form into broad light and shadow families.",
+        "practice": "Paint the objects in just three values. Connect the cast shadow to the point where each object touches the table."
+      },
+      {
+        "title": "Choose your edges",
+        "idea": "A sharper edge near the focal point stands out against nearby soft transitions.",
+        "practice": "Sharpen the stem and soften the far edge of the pear. Check the composition at one quarter size before export."
+      }
+    ]
+  },
+  {
+    "id": "godot-game",
+    "title": "Godot Game Development",
+    "level": "beginner",
+    "description": "Build a playable 2D collection game in Godot 4 using GDScript. Organize reusable scenes, map keyboard controls and connect pickups to a score display. Finish by testing movement and restarting a round.",
+    "resource": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html",
+    "lessons": [
+      {
+        "title": "Compose a player scene",
+        "idea": "A CharacterBody2D can own both a visible sprite and a separate collision shape.",
+        "practice": "Add Sprite2D and CollisionShape2D as children. Save the player as a scene and instance it in a level."
+      },
+      {
+        "title": "Move with input actions",
+        "idea": "Input.get_vector combines four actions and limits the length of the direction vector.",
+        "practice": "Define left, right, up and down. Set velocity to direction times speed in _physics_process and call move_and_slide()."
+      },
+      {
+        "title": "Connect a pickup signal",
+        "idea": "An Area2D can announce contact without owning the score display.",
+        "practice": "Connect body_entered, check the player group, emit a collected signal and remove the pickup. Verify the score increases once."
+      }
+    ]
+  },
+  {
+    "id": "video-editing",
+    "title": "Video Editing & Cinematography",
+    "level": "intermediate",
+    "description": "Edit a visually coherent scene from footage you shoot on a phone. Plan coverage, preserve screen direction, cut on movement and build an audio bridge. Deliver a short export with a written explanation of two cuts.",
+    "resource": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+    "lessons": [
+      {
+        "title": "Plan your coverage",
+        "idea": "A wide shot locates the action. A close shot can isolate the decision that changes the scene.",
+        "practice": "Film someone picking up a key. Capture a wide, a hand detail and a reaction from the same side of the action line."
+      },
+      {
+        "title": "Match on action",
+        "idea": "Cutting during a gesture can make two camera positions feel like one continuous action.",
+        "practice": "End the wide shot as fingers reach the key. Start the detail at the same hand position. Check for a repeated movement."
+      },
+      {
+        "title": "Sound across the cut",
+        "idea": "A J-cut starts the next sound before the next image appears.",
+        "practice": "Bring in a door sound a moment before the reaction. Compare the edit with a hard audio cut using headphones."
+      }
+    ]
+  },
+  {
+    "id": "web-development",
+    "title": "Web Development",
+    "level": "beginner",
+    "description": "Create an accessible project gallery in HTML, CSS and JavaScript. Start with semantic structure, build a responsive layout and implement filters with visible keyboard focus and useful empty states. Test at mobile and desktop widths.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+    "lessons": [
+      {
+        "title": "Structure a document",
+        "idea": "Headings describe the page hierarchy while landmarks help readers jump to the main content.",
+        "practice": "Give the gallery one h1. Place each project in an article with a heading and a descriptive link."
+      },
+      {
+        "title": "Fit a responsive grid",
+        "idea": "CSS Grid can wrap cards automatically when the available width changes.",
+        "practice": "Use repeat(auto-fit, minmax(min(100%, 16rem), 1fr)) for the columns. Inspect the result at 360 and 1280 pixels."
+      },
+      {
+        "title": "Filter with JavaScript",
+        "idea": "A filter derives a visible list from the original data. Keeping the source intact makes reset predictable.",
+        "practice": "Listen for input, normalize the search text and filter titles. Announce the result count and test an empty match."
+      }
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "title": "Artificial Intelligence & Machine Learning",
+    "level": "beginner",
+    "description": "Frame a prediction problem, split a small labelled dataset and compare a simple classifier to a baseline. Learn how data leakage distorts results and explain the cost of different mistakes in a one-page model card.",
+    "resource": "https://developers.google.com/machine-learning/crash-course",
+    "lessons": [
+      {
+        "title": "Frame a prediction",
+        "idea": "A label is the outcome you want to predict. Features must be available at the moment of prediction.",
+        "practice": "Predict whether a library book will be returned late. List three available features and exclude the actual return date."
+      },
+      {
+        "title": "Keep a test set separate",
+        "idea": "Fitting preprocessing on the full dataset can leak information from the test set.",
+        "practice": "Split the examples first. Compute the mean on training data only and apply that same mean to both sets."
+      },
+      {
+        "title": "Explain a confusion matrix",
+        "idea": "Precision asks how many positive predictions were correct. Recall asks how many actual positives were found.",
+        "practice": "With eight true positives, two false positives and four misses, calculate precision and recall. Explain which error costs more."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "title": "Cybersecurity",
+    "level": "beginner",
+    "description": "Protect a small student service using asset inventories, least privilege and a recovery plan. Map who needs access to which records, review safe example logs and rehearse incident response with a tabletop exercise.",
+    "resource": "https://www.cisa.gov/secure-our-world",
+    "lessons": [
+      {
+        "title": "Inventory and trust boundaries",
+        "idea": "A trust boundary is a place where the application must reassess who can perform an action.",
+        "practice": "Draw a browser, an API and a database. Mark where identity is checked and where personal records are stored."
+      },
+      {
+        "title": "Design least privilege",
+        "idea": "A signed-in identity still needs permission for the requested record and operation.",
+        "practice": "Write a permission table for a student and a teacher. Include an attempt to view another student's private notes and deny it."
+      },
+      {
+        "title": "Rehearse recovery",
+        "idea": "A backup is useful only when a restore has been tested and its contents verified.",
+        "practice": "Write a tabletop plan for an accidental deletion. Assign a recovery owner and describe how to verify a test restore."
+      }
+    ]
+  }
+]

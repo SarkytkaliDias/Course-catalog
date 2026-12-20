@@ -1,0 +1,7 @@
+courses, students, logins, lessons, completions, resumes, vectors [22, 8, 4, 40, 1, 1, 22]
+courses, students, logins, lessons, completions, resumes, vectors [22, 8, 4, 40, 1, 1, 22]
+browser interfaces [('modern-frontend', 0.727607), ('anime-sakuga', 0.242536), ('video-editing', 0.133631), ('digital-art', 0.127)]
+tables queries [('databases-postgresql', 0.707107), ('web-security', 0.294884), ('ai-filmmaking', 0.129099)]
+services endpoints [('backend-fastapi', 0.603023), ('modern-frontend', 0.121268)]
+intrusion defense [('web-security', 0.208514)]
+arctic penguin migration []

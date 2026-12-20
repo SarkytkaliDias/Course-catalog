@@ -1,0 +1,2 @@
+Alembic migration environment for the Course Catalog API.
+Run Alembic commands from the project root, where alembic.ini is located.

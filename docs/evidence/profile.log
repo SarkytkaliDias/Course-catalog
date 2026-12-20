@@ -1,0 +1,12 @@
+ok 360 avatar-picker overflow 0
+ok 360 profile-empty overflow 0
+ok 360 active, completed, lesson totals, 33%, 66%, 100% and no early PDF
+ok 360 profile overflow 0
+ok 360 verify overflow 0
+ok 360 profile, avatar, 2 PDF downloads, public proof, revocation and password rotation
+ok 1280 avatar-picker overflow 0
+ok 1280 profile-empty overflow 0
+ok 1280 active, completed, lesson totals, 33%, 66%, 100% and no early PDF
+ok 1280 profile overflow 0
+ok 1280 verify overflow 0
+ok 1280 profile, avatar, 2 PDF downloads, public proof, revocation and password rotation

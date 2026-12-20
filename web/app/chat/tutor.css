@@ -1,0 +1,442 @@
+main:has(.tutor) {
+  padding-block: 22px;
+}
+.tutor {
+  position: relative;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+  height: calc(100dvh - 135px);
+  min-height: 540px;
+  box-shadow: 0 10px 40px #27366309;
+}
+.tHistory,
+.tMain {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+.tHistory {
+  padding: 25px 17px;
+  gap: 20px;
+  background: #f7f7fc;
+  border-right: 1px solid var(--line);
+  font-size: 14px;
+}
+.tHistory > .between {
+  padding-inline: 5px;
+  font-size: 16px;
+}
+.tHistory > .btn {
+  width: 100%;
+  justify-content: center;
+}
+.tSessions {
+  flex: 1;
+  overflow: auto;
+}
+.tSession,
+.tTools,
+.copyText,
+.tHead,
+.tLesson,
+.tTools button {
+  display: flex;
+  align-items: center;
+}
+.tSession {
+  padding: 4px 2px 4px 11px;
+  border-radius: 11px;
+  color: #495169;
+  margin-bottom: 5px;
+}
+.tSession.selected {
+  background: #e9e5ff;
+  color: #4626c0;
+}
+.tSession:hover {
+  background: #efeff9;
+}
+.tSession button {
+  padding: 8px 6px;
+}
+.tSession .tName {
+  text-align: left;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  flex: 1;
+  font-size: 14px;
+  padding-left: 1px;
+}
+.tHint {
+  padding: 25px 15px;
+  color: #616782;
+  line-height: 1.5;
+}
+.tHint svg {
+  margin-bottom: 10px;
+}
+.tHead {
+  padding: 17px 26px;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  min-height: 63px;
+}
+.tHead h1 {
+  font-size: 20px;
+  letter-spacing: -0.7px;
+  line-height: 1.1;
+  margin: 0;
+  flex: 1;
+}
+.offline,
+.tutor select {
+  padding: 6px 10px;
+  border: 1px solid #e2dffa;
+  color: #5843bd;
+  background: #f5f3ff;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  width: auto;
+  height: auto;
+}
+.tLesson {
+  background: #efedff;
+  font-size: 14px;
+  gap: 7px;
+  color: #452fc2;
+  padding: 8px 21px;
+}
+.tLesson svg {
+  flex-shrink: 0;
+}
+.tFeed {
+  min-height: 0;
+  flex: 1;
+  overflow-y: auto;
+  padding: 25px max(5%, (100% - 730px)/2);
+  overscroll-behavior: contain;
+}
+.tWelcome {
+  margin: auto;
+  max-width: 640px;
+  text-align: center;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.tStar {
+  background: linear-gradient(135deg, #9877ff, #5532db);
+  color: white;
+  padding: 13px;
+  border-radius: 19px;
+  box-shadow: 0 6px 26px #7458ee3d;
+  width: fit-content;
+  margin: 0 auto 18px;
+}
+.tWelcome h2 {
+  font-size: clamp(24px, 2.65vw, 35px);
+  letter-spacing: -1.25px;
+  line-height: 1.16;
+}
+.tWelcome p,
+.tNote,
+.tForm small,
+.tIdeas span {
+  color: var(--soft);
+}
+.tWelcome p {
+  margin-top: 9px;
+}
+.tIdeas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+  margin-top: 24px;
+}
+.tIdeas button {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 5px 10px;
+  text-align: left;
+  padding: 17px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.tIdeas span {
+  grid-column: 2;
+  font-size: 13px;
+}
+.tIdeas svg,
+.tAnswer > .row,
+.tThinking {
+  color: var(--purple);
+}
+.tIdeas button:nth-child(2) svg {
+  color: #037e79;
+}
+.tIdeas button:nth-child(3) svg {
+  color: #bd5321;
+}
+.tIdeas button:nth-child(4) svg {
+  color: #2471ca;
+}
+.tIdeas button:hover {
+  background: #f7f6ff;
+  border-color: #c9bffa;
+}
+.tBottom {
+  width: min(90%, 740px);
+  margin: auto;
+  padding: 8px 0 13px;
+}
+.tForm {
+  background: #fff;
+  box-shadow: 0 3px 18px #3822830c;
+  border: 1px solid #d8d8e8;
+  padding: 12px 14px;
+  border-radius: 19px;
+}
+.tForm:focus-within {
+  border-color: #9478ff;
+  box-shadow: 0 0 0 3px #ede9ff;
+}
+.tForm textarea {
+  background: none;
+  width: 100%;
+  outline: 0 !important;
+  padding: 3px 4px;
+  resize: none;
+  font-size: 16px;
+  line-height: 1.45;
+  min-height: 0;
+  height: 54px;
+  border: none;
+}
+.tForm .btn {
+  padding: 0;
+  min-height: 36px;
+  height: 36px;
+  width: 36px;
+  border-radius: 11px;
+  justify-content: center;
+}
+.tNote {
+  text-align: center;
+  margin: 9px 0 0;
+  font-size: 12px;
+}
+.tQuestion {
+  white-space: pre-wrap;
+  border-radius: 18px 18px 4px 18px;
+  width: fit-content;
+  max-width: 88%;
+  margin: 0 0 24px auto;
+  background: #f0edff;
+  padding: 13px 18px;
+  color: #27204b;
+}
+.tAnswer {
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+.tAnswer > .row {
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.tTyping {
+  white-space: pre-wrap;
+}
+.md h3 {
+  font-size: 20px;
+  letter-spacing: -0.35px;
+}
+.md p {
+  margin: 0;
+  color: inherit;
+  line-height: inherit;
+}
+.tGap {
+  height: 12px;
+}
+.md blockquote {
+  border-left: 3px solid #9077f4;
+  padding: 4px 13px;
+}
+.tLink {
+  color: #5033c8;
+  font-weight: 600;
+}
+.tLink svg {
+  display: inline;
+}
+.tList {
+  padding-left: 14px;
+  position: relative;
+}
+.tList:before {
+  content: "•";
+  color: var(--purple);
+  position: absolute;
+  left: 0;
+}
+.tTools {
+  gap: 17px;
+  margin-top: 15px;
+}
+.tTools button,
+.copyText,
+.tThinking {
+  font-size: 13px;
+  gap: 6px;
+  color: #595f78;
+}
+.tTools button:hover,
+.tSession button:hover {
+  color: var(--purple);
+}
+.md code {
+  background: #f3efff;
+  color: #4b30b9;
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: 0.9em;
+}
+.snippet {
+  background: #17192d;
+  border-radius: 14px;
+  overflow: hidden;
+  color: #fff;
+  margin: 14px auto;
+}
+.snippet > .between {
+  padding: 9px 17px;
+  background: #272941;
+  color: #c6cbde;
+  font-size: 13px;
+}
+.snippet button {
+  color: #fff;
+}
+.snippet pre {
+  overflow: auto;
+  padding: 15px 18px;
+}
+.snippet code {
+  background: none;
+  color: #beefeb;
+  padding: 0;
+}
+.tError {
+  background: #fff2f2;
+  color: #93212b;
+  border-radius: 10px;
+  padding: 7px 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.tMobile {
+  display: none;
+}
+@media (max-width: 1000px) {
+  .tutor {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  main.frame:has(.tutor) {
+    width: 100%;
+    padding: 0;
+  }
+  .tutor {
+    display: flex;
+    flex-direction: column;
+    border-radius: 0;
+    height: calc(100dvh - 69px);
+    border: 0;
+    min-height: 445px;
+  }
+  .tMain {
+    flex: 1;
+  }
+  .tHistory {
+    display: none;
+  }
+  .historyOpen .tHistory {
+    display: flex;
+    flex: 1;
+  }
+  .historyOpen .tMain {
+    display: none;
+  }
+  .tMobile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 36px;
+  }
+  .tHead {
+    padding: 9px;
+    gap: 5px;
+    min-height: 50px;
+  }
+  .tHead h1 {
+    font-size: 16px;
+    letter-spacing: -0.45px;
+  }
+  .tHead select,
+  .offline {
+    font-size: 11px;
+    padding: 5px;
+    max-width: 124px;
+  }
+  .tWelcome p {
+    font-size: 14px;
+  }
+  .tStar {
+    margin-bottom: 12px;
+    padding: 10px;
+  }
+  .tIdeas {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 18px;
+  }
+  .tIdeas button {
+    padding: 12px;
+    font-size: 14px;
+  }
+  .tIdeas span {
+    display: none;
+  }
+  .tBottom {
+    width: 94%;
+  }
+  .tForm {
+    padding: 9px;
+  }
+  .tForm textarea {
+    height: 49px;
+  }
+  .tFeed {
+    padding: 16px;
+  }
+  .tNote {
+    font-size: 11px;
+  }
+  .tAnswer {
+    font-size: 15px;
+  }
+}
