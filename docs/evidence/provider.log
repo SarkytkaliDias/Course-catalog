@@ -1,0 +1,5 @@
+ok server rejects model substitution, cloud Ollama model and non-local base
+ok credentials, contact details and identifiers rejected in prior turns
+ok simulated Free stream, missing key, 429, 402, 503 and incomplete stream. One request per configured attempt
+ok simulated Ollama NDJSON stream without credentials
+ok paid Tutor disabled, no paid requests

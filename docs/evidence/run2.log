@@ -1,0 +1,620 @@
+ok GET /openapi.json - 200 expected 200
+ok guest GET /chats - 401 expected 401 unauthorized
+ok guest POST /chats - 401 expected 401 unauthorized
+ok guest GET /chats/{id} - 401 expected 401 unauthorized
+ok guest PUT /chats/{id} - 401 expected 401 unauthorized
+ok guest DELETE /chats/{id} - 401 expected 401 unauthorized
+ok guest POST /chats/{id}/messages - 401 expected 401 unauthorized
+ok guest POST /chats/{id}/regenerate - 401 expected 401 unauthorized
+ok guest GET /account - 401 expected 401 unauthorized
+ok guest PUT /account - 401 expected 401 unauthorized
+ok guest GET /account/avatar - 401 expected 401 unauthorized
+ok guest PUT /account/avatar - 401 expected 401 unauthorized
+ok guest PUT /account/password - 401 expected 401 unauthorized
+ok guest GET /account/certificates - 401 expected 401 unauthorized
+ok guest GET /admin/certificates - 401 expected 401 unauthorized
+ok guest DELETE /certificates/{code} - 401 expected 401 unauthorized
+ok guest GET /certificates/{code}/pdf - 401 expected 401 unauthorized
+ok guest POST /ws/ticket - 401 expected 401 unauthorized
+ok guest GET /me - 401 expected 401 unauthorized
+ok guest POST /courses - 401 expected 401 unauthorized
+ok guest PUT /courses/{id} - 401 expected 401 unauthorized
+ok guest DELETE /courses/{id} - 401 expected 401 unauthorized
+ok guest POST /courses/{id}/like - 401 expected 401 unauthorized
+ok guest POST /students - 401 expected 401 unauthorized
+ok guest GET /students/{id} - 401 expected 401 unauthorized
+ok guest GET /students/{id}/enrollments - 401 expected 401 unauthorized
+ok guest GET /enrollments - 401 expected 401 unauthorized
+ok guest POST /enrollments - 401 expected 401 unauthorized
+ok guest DELETE /enrollments/{id} - 401 expected 401 unauthorized
+ok guest POST /courses/{id}/lessons - 401 expected 401 unauthorized
+ok guest GET /lessons/{id} - 401 expected 401 unauthorized
+ok guest PUT /lessons/{id} - 401 expected 401 unauthorized
+ok guest DELETE /lessons/{id} - 401 expected 401 unauthorized
+ok guest PUT /lessons/{id}/video - 401 expected 401 unauthorized
+ok guest GET /lessons/{id}/video - 401 expected 401 unauthorized
+ok guest PUT /lessons/{id}/progress - 401 expected 401 unauthorized
+ok guest GET /courses/{id}/progress - 401 expected 401 unauthorized
+ok guest GET /favorites - 401 expected 401 unauthorized
+ok guest PUT /favorites/{id} - 401 expected 401 unauthorized
+ok guest DELETE /favorites/{id} - 401 expected 401 unauthorized
+ok guest GET /lessons/{id}/position - 401 expected 401 unauthorized
+ok guest PUT /lessons/{id}/position - 401 expected 401 unauthorized
+ok guest GET /search - 401 expected 401 unauthorized
+ok guest POST /ai/recommend - 401 expected 401 unauthorized
+ok guest POST /ai/ask - 401 expected 401 unauthorized
+ok OpenAPI public surface - 53
+ok GET /health - 200 expected 200
+ok health - database query
+ok GET /me - 401 expected 401 unauthorized
+ok PATCH /courses - 405 expected 405 method-not-allowed
+ok GET /unknown - 404 expected 404 not-found
+ok GET /courses/missing-2924c1dc2a21 - 404 expected 404 course-not-found
+ok filters {'page_size': 0} - 422 expected 422 validation-error
+ok filters {'page_size': 101} - 422 expected 422 validation-error
+ok filters {'page': 0} - 422 expected 422 validation-error
+ok filters {'sort': 'x'} - 422 expected 422 validation-error
+ok filters {'level': 'x'} - 422 expected 422 validation-error
+ok filters {'level': "' OR '1'='1"} - 422 expected 422 validation-error
+ok filters {'sort': "' OR '1'='1"} - 422 expected 422 validation-error
+ok GET /courses - 200 expected 200
+ok demo catalog - 22
+ok GET /courses/anime-sakuga/lessons - 200 expected 200
+ok New track anime-sakuga - 3
+ok GET /courses/ai-filmmaking/lessons - 200 expected 200
+ok New track ai-filmmaking - 3
+ok GET /courses/ai-video/lessons - 200 expected 200
+ok New track ai-video - 3
+ok GET /courses/character-design/lessons - 200 expected 200
+ok New track character-design - 3
+ok GET /courses/digital-art/lessons - 200 expected 200
+ok New track digital-art - 3
+ok GET /courses/godot-game/lessons - 200 expected 200
+ok New track godot-game - 3
+ok GET /courses/video-editing/lessons - 200 expected 200
+ok New track video-editing - 3
+ok GET /courses/web-development/lessons - 200 expected 200
+ok New track web-development - 3
+ok GET /courses/ai-ml/lessons - 200 expected 200
+ok New track ai-ml - 3
+ok GET /courses/cybersecurity/lessons - 200 expected 200
+ok New track cybersecurity - 3
+ok demo videos - 40
+ok CORS exposes total - 22
+ok GET /courses - 200 expected 200
+ok API-05 aggregate SQL - 2
+ok GET /courses - 200 expected 200
+ok elective + level - 10
+ok GET /stats/courses - 200 expected 200
+ok CORS evil origin - 400
+ok register short length 14 - 422 expected 422 validation-error
+ok register long length 129 - 422 expected 422 validation-error
+ok register upper length 128 - 201 expected 201
+ok POST /auth/register - 422 expected 422 validation-error
+ok register alice length 15 - 201 expected 201
+ok register bob length 15 - 201 expected 201
+ok register alice length 15 - 409 expected 409 email-taken
+ok register ALICE length 15 - 409 expected 409 email-taken
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok uniform failure - (0.056, 0.055)
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 200 expected 200
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 429 expected 429 rate-limited
+ok POST /auth/login - 200 expected 200
+ok GET /me - 200 expected 200
+ok GET /me - 200 expected 200
+ok register profile length 15 - 201 expected 201
+ok GET /account - 200 expected 200
+ok GET /account - 200 expected 200
+ok Profile empty - 0
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 422 expected 422 validation-error
+ok PUT /account - 200 expected 200
+ok GET /account - 200 expected 200
+ok Profile name, bio and preset persisted - owl
+ok GET /me - 200 expected 200
+ok GET /students/20 - 200 expected 200
+ok Student synchronized - 20
+ok GET /account - 200 expected 200
+ok Other account unaffected - isolated
+ok GET /account/avatar - 404 expected 404 avatar-not-found
+ok PUT /account/avatar - 415 expected 415 unsupported-avatar
+ok PUT /account/avatar - 415 expected 415 unsupported-avatar
+ok PUT /account/avatar - 415 expected 415 unsupported-avatar
+ok PUT /account/avatar - 413 expected 413 avatar-too-large
+ok PUT /account/avatar - 422 expected 422 invalid-data
+ok PUT /account/avatar - 200 expected 200
+ok GET /account/avatar - 200 expected 200
+ok WebP re-encode and metadata removal - 198
+ok GET /account/avatar - 404 expected 404 avatar-not-found
+ok PUT /account/avatar - 415 expected 415 unsupported-avatar
+ok GET /account/avatar - 200 expected 200
+ok Failed replacement preserves avatar - unchanged
+ok PUT /account - 200 expected 200
+ok GET /account/avatar - 404 expected 404 avatar-not-found
+ok PUT /account/password - 422 expected 422 validation-error
+ok PUT /account/password - 422 expected 422 invalid-data
+ok PUT /account/password - 403 expected 403 forbidden
+ok Password never echoed - 403
+ok POST /auth/login - 200 expected 200
+ok PUT /account/password - 204 expected 204
+ok GET /account - 401 expected 401 unauthorized
+ok POST /ws/ticket - 401 expected 401 unauthorized
+ok expired GraphQL session - 401 expected 401 unauthorized
+ok GET /account - 401 expected 401 unauthorized
+ok POST /ws/ticket - 401 expected 401 unauthorized
+ok expired GraphQL session - 401 expected 401 unauthorized
+ok POST /auth/login - 401 expected 401 unauthorized
+ok POST /auth/login - 200 expected 200
+ok GET /account - 200 expected 200
+ok PUT http://localhost:3000/api/account/password - 403 expected 403
+ok PUT http://localhost:3000/api/account/avatar - 403 expected 403
+ok PUT http://localhost:3000/api/account - 403 expected 403
+ok DELETE http://localhost:3000/api/certificates/[code] - 403 expected 403
+ok GET /me - 200 expected 200
+ok admin role - role
+ok GET /students/18 - 200 expected 200
+ok no secrets in profile - ['name', 'email', 'id']
+ok GET /students/18/enrollments - 200 expected 200
+ok GET /students/18 - 200 expected 200
+ok no secrets in profile - ['name', 'email', 'id']
+ok GET /students/18/enrollments - 200 expected 200
+ok GET /students/18 - 403 expected 403 forbidden
+ok GET /students/18/enrollments - 403 expected 403 forbidden
+ok GET /students/999999999 - 404 expected 404 student-not-found
+ok GET /students/999999999/enrollments - 404 expected 404 student-not-found
+ok POST /students - 403 expected 403 forbidden
+ok POST /students - 201 expected 201
+ok POST /students - 409 expected 409 email-taken
+ok GET /enrollments - 403 expected 403 forbidden
+ok GET /enrollments - 200 expected 200
+ok POST /students - 422 expected 422 validation-error
+ok POST /courses - 403 expected 403 forbidden
+ok POST /courses - 422 expected 422 validation-error
+ok invalid course id - 422 expected 422 validation-error
+ok invalid course id - 422 expected 422 validation-error
+ok invalid course title - 422 expected 422 validation-error
+ok invalid course credits - 422 expected 422 validation-error
+ok invalid course level - 422 expected 422 validation-error
+ok invalid course description - 422 expected 422 validation-error
+ok POST /courses - 201 expected 201
+ok POST /courses - 201 expected 201
+ok POST /courses - 201 expected 201
+ok POST /courses - 201 expected 201
+ok POST /courses - 201 expected 201
+ok POST /courses - 201 expected 201
+ok POST /courses - 409 expected 409 course-id-taken
+ok PUT /courses/check-2924c1dc2a21 - 403 expected 403 forbidden
+ok PUT /courses/check-2924c1dc2a21 - 422 expected 422 validation-error
+ok DELETE /courses/check-2924c1dc2a21 - 403 expected 403 forbidden
+ok PUT /courses/check-2924c1dc2a21-none - 404 expected 404 course-not-found
+ok DELETE /courses/check-2924c1dc2a21-none - 404 expected 404 course-not-found
+ok POST /courses/check-2924c1dc2a21-none/like - 404 expected 404 course-not-found
+ok GET /courses/check-2924c1dc2a21-none/lessons - 404 expected 404 course-not-found
+ok GET /courses/check-2924c1dc2a21-none/progress - 404 expected 404 course-not-found
+ok GET http://localhost:3000/ - 200 expected 200
+ok SEC-06 / - nonce, CSP, referrer, nosniff
+ok GET http://localhost:3000/login - 200 expected 200
+ok SEC-06 /login - nonce, CSP, referrer, nosniff
+ok GET http://localhost:3000/courses - 200 expected 200
+ok SEC-06 /courses - nonce, CSP, referrer, nosniff
+ok GET http://localhost:3000/courses/check-2924c1dc2a21 - 200 expected 200
+ok SEC-06 /courses/check-2924c1dc2a21 - nonce, CSP, referrer, nosniff
+ok SEC-05 escaped text - HTML bytes 17074
+ok guest redirect /my-courses - 307
+ok guest redirect /account - 307
+ok guest redirect /assistant - 307
+ok guest redirect /chat - 307
+ok guest redirect /favorites - 307
+ok guest redirect /admin/courses - 307
+ok guest redirect /courses/check-2924c1dc2a21/lessons/1 - 307
+ok GET http://localhost:3000/api/lessons/1/video - 401 expected 401
+ok CSRF /lessons/1/video foreign - 403 expected 403
+ok CSRF /lessons/1/video missing - 403 expected 403
+ok CSRF /ws/ticket foreign - 403 expected 403
+ok CSRF /ws/ticket missing - 403 expected 403
+ok CSRF /enrollments/1 foreign - 403 expected 403
+ok CSRF /enrollments/1 missing - 403 expected 403
+ok CSRF /courses/check-2924c1dc2a21/like foreign - 403 expected 403
+ok CSRF /courses/check-2924c1dc2a21/like missing - 403 expected 403
+ok CSRF /favorites/check-2924c1dc2a21 foreign - 403 expected 403
+ok CSRF /favorites/check-2924c1dc2a21 missing - 403 expected 403
+ok PUT /courses/check-2924c1dc2a21 - 200 expected 200
+ok GET /search - 200 expected 200
+ok AI-05 updated content - ['check-2924c1dc2a21']
+ok GET /courses/check-2924c1dc2a21/similar - 200 expected 200
+ok FX similar excludes self - 4
+ok GET /courses/check-2924c1dc2a21/similar - 422 expected 422 validation-error
+ok GET /courses/check-2924c1dc2a21-none/similar - 404 expected 404 course-not-found
+ok GET /favorites - 403 expected 403 forbidden
+ok PUT /favorites/check-2924c1dc2a21 - 403 expected 403 forbidden
+ok PUT /favorites/check-2924c1dc2a21 - 204 expected 204
+ok PUT /favorites/check-2924c1dc2a21 - 204 expected 204
+ok GET /favorites - 200 expected 200
+ok FX own favorite unique - check-2924c1dc2a21
+ok GET /favorites - 200 expected 200
+ok FX other favorites private - other user
+ok DELETE /favorites/check-2924c1dc2a21 - 204 expected 204
+ok GET /favorites - 200 expected 200
+ok FX removed - empty
+ok DELETE /favorites/check-2924c1dc2a21 - 403 expected 403 forbidden
+ok PUT /favorites/check-2924c1dc2a21-none - 404 expected 404 course-not-found
+ok POST /enrollments - 403 expected 403 forbidden
+ok POST /enrollments - 422 expected 422 validation-error
+ok POST /enrollments - 404 expected 404 course-not-found
+ok POST /enrollments - 404 expected 404 student-not-found
+ok POST /enrollments - 201 expected 201
+ok POST /enrollments - 409 expected 409 already-enrolled
+ok DELETE /courses/check-2924c1dc2a21 - 409 expected 409 course-has-enrollments
+ok DELETE /enrollments/23 - 403 expected 403 forbidden
+ok POST /courses/check-2924c1dc2a21/lessons - 403 expected 403 forbidden
+ok POST /courses/check-2924c1dc2a21-none/lessons - 404 expected 404 course-not-found
+ok invalid lesson position - 422 expected 422 validation-error
+ok invalid lesson durationSeconds - 422 expected 422 validation-error
+ok invalid lesson durationSeconds - 422 expected 422 validation-error
+ok invalid lesson title - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 422 expected 422 validation-error
+ok POST /courses/check-2924c1dc2a21/lessons - 201 expected 201
+ok Admin resource round trip - 2
+ok POST /chats - 404 expected 404 lesson-not-found
+ok GET /courses/check-2924c1dc2a21/lessons - 200 expected 200
+ok GET /courses/check-2924c1dc2a21/lessons - 200 expected 200
+ok GET /courses/check-2924c1dc2a21/lessons - 200 expected 200
+ok draft private - 46
+ok GET /lessons/46 - 200 expected 200
+ok GET /lessons/46/video - 404 expected 404 video-not-found
+ok GET /lessons/46 - 404 expected 404 lesson-not-found
+ok GET /lessons/46/video - 404 expected 404 lesson-not-found
+ok PUT /lessons/46/progress - 404 expected 404 lesson-not-found
+ok GET /lessons/46 - 404 expected 404 lesson-not-found
+ok GET /lessons/46/video - 404 expected 404 lesson-not-found
+ok PUT /lessons/46/progress - 404 expected 404 lesson-not-found
+ok PUT /lessons/46 - 403 expected 403 forbidden
+ok PUT /lessons/46 - 422 expected 422 validation-error
+ok DELETE /lessons/46 - 403 expected 403 forbidden
+ok PUT /lessons/46/video - 403 expected 403 forbidden
+ok PUT /lessons/46/video - 415 expected 415 unsupported-video-type
+ok PUT /lessons/46/video - 413 expected 413 video-too-large
+ok PUT /lessons/46/video - 200 expected 200
+ok GET /lessons/46/video - 200 expected 200
+ok WebM sniff - 1104
+ok PUT /lessons/46/video - 200 expected 200
+ok replacement hides storage key - ['id', 'title', 'durationSeconds', 'position', 'isPreview', 'hasVideo', 'videoType', 'videoSize', 'resources', 'description', 'courseId']
+ok GET /courses/check-2924c1dc2a21/lessons - 200 expected 200
+ok public lesson shape - ['id', 'title', 'durationSeconds', 'position', 'isPreview']
+ok GET /lessons/46 - 200 expected 200
+ok GET /lessons/46/video - 200 expected 200
+ok PUT /lessons/46/progress - 403 expected 403 forbidden
+ok PUT /lessons/46 - 200 expected 200
+ok GET /lessons/46 - 403 expected 403 forbidden
+ok GET /lessons/46/video - 403 expected 403 forbidden
+ok GET /lessons/46 - 200 expected 200
+ok GET /lessons/46/video - 200 expected 200
+ok GET /lessons/46/video - 200 expected 200
+ok protected MP4 headers and bytes - 2062
+ok GET /lessons/46/video - 206 expected 206
+ok range 0-9 - bytes 0-9/2062
+ok GET /lessons/46/video - 206 expected 206
+ok range 3- - bytes 3-2061/2062
+ok GET /lessons/46/video - 206 expected 206
+ok range -12 - bytes 2050-2061/2062
+ok GET /lessons/46/video - 206 expected 206
+ok range 25-99999 - bytes 25-2061/2062
+ok GET /lessons/46/video - 416 expected 416 invalid-range
+ok 416 9999- - bytes */2062
+ok GET /lessons/46/video - 416 expected 416 invalid-range
+ok 416 9-4 - bytes */2062
+ok GET /lessons/46/video - 416 expected 416 invalid-range
+ok 416 -0 - bytes */2062
+ok GET /lessons/46/video - 416 expected 416 invalid-range
+ok 416 bad - bytes */2062
+ok GET /lessons/46/video - 416 expected 416 invalid-range
+ok 416 1-2,4-5 - bytes */2062
+ok PUT /lessons/46/progress - 403 expected 403 forbidden
+ok PUT /lessons/46/progress - 422 expected 422 validation-error
+ok GET /lessons/46/position - 403 expected 403 forbidden
+ok PUT /lessons/46/position - 403 expected 403 forbidden
+ok PUT /lessons/46/position - 422 expected 422 invalid-data
+ok PUT /lessons/46/position - 422 expected 422 validation-error
+ok PUT /lessons/46/position - 200 expected 200
+ok GET /lessons/46/position - 200 expected 200
+ok FX resume - second 13
+ok GET /courses/check-2924c1dc2a21/progress - 200 expected 200
+ok nonmember zero - {'completedLessonIds': [], 'completedLessons': 0, 'totalLessons': 0, 'percent': 0, 'nextLessonId': None, 'resumeLessonId': None, 'positionSeconds': 0}
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - data
+ok GraphQL Continue - {'percent': 0, 'totalLessons': 1, 'nextLessonId': '46', 'resumeLessonId': '46', 'positionSeconds': 13}
+ok GET /account/certificates - 200 expected 200
+ok No certificate before completion - empty
+ok PUT /lessons/46/progress - 200 expected 200
+ok progress True - 100
+ok PUT /lessons/46/progress - 200 expected 200
+ok progress True - 100
+ok PUT /lessons/46/progress - 200 expected 200
+ok progress False - 0
+ok PUT /lessons/46/progress - 200 expected 200
+ok progress True - 100
+ok GET /account/certificates - 200 expected 200
+ok Exactly one award after repeated marks - 1
+ok URL-safe certificate key - 22
+ok GET /certificates/[code] - 200 expected 200
+ok Public proof has only snapshot fields - ['courseTitle', 'issuedOn', 'studentName']
+ok GET /account/certificates - 200 expected 200
+ok Other student list empty - private
+ok GET /account/certificates - 403 expected 403 forbidden
+ok GET /admin/certificates - 403 expected 403 forbidden
+ok GET /admin/certificates - 200 expected 200
+ok Admin sees issued certificate - 3
+ok GET /certificates/incorrect - 404 expected 404 certificate-not-found
+ok GET /certificates/[code]/pdf - 401 expected 401 unauthorized
+ok GET /certificates/[code]/pdf - 404 expected 404 certificate-not-found
+ok GET /certificates/[code]/pdf - 403 expected 403 forbidden
+ok GET /certificates/[code]/pdf - 200 expected 200
+ok Private PDF, code and verification link - 26161
+ok PUT /account - 200 expected 200
+ok GET /certificates/[code] - 200 expected 200
+ok Historic name preserved - snapshot
+ok GET /account - 200 expected 200
+ok Profile 100 percent - 100
+ok DELETE /certificates/[code] - 403 expected 403 forbidden
+ok DELETE /certificates/[code] - 403 expected 403 forbidden
+ok DELETE /certificates/[code] - 204 expected 204
+ok GET /certificates/[code] - 404 expected 404 certificate-not-found
+ok GET /certificates/[code]/pdf - 404 expected 404 certificate-not-found
+ok PUT /lessons/46/progress - 200 expected 200
+ok PUT /lessons/46/progress - 200 expected 200
+ok GET /account/certificates - 200 expected 200
+ok Revocation permanent - 1
+ok DELETE /enrollments/23 - 204 expected 204
+ok DELETE /enrollments/23 - 404 expected 404 enrollment-not-found
+ok POST /enrollments - 201 expected 201
+ok POST /enrollments - 201 expected 201
+ok POST /enrollments - 201 expected 201
+ok POST /enrollments - 201 expected 201
+ok POST /enrollments - 201 expected 201
+ok GET /courses/check-2924c1dc2a21/progress - 200 expected 200
+ok progress preserved - re-enrolled
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - data
+ok API-05 N+1 - (5, 5)
+ok GraphQL {courses(limit:1){id} course(id:"check-2924c1dc2a21"){id en - data
+ok GraphQL public aggregates - 1
+ok GraphQL {me{id role email}} - refused
+ok GraphQL {students(limit:1){id email}} - refused
+ok GraphQL {enrollments(limit:1){id student{name email}}} - refused
+ok GraphQL {course(id:"check-2924c1dc2a21"){enrollments{student{email} - refused
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - refused
+ok GraphQL mutation {likeCourse(id:"check-2924c1dc2a21"){course{id lik - refused
+ok GraphQL mutation {enroll(input:{studentId:18, courseId:"check-2924c - refused
+ok GraphQL {courses(limit:1){id} course(id:"check-2924c1dc2a21"){id en - data
+ok GraphQL public aggregates - 1
+ok GraphQL {me{id role email}} - data
+ok GraphQL {students(limit:1){id email}} - refused
+ok GraphQL {enrollments(limit:1){id student{name email}}} - refused
+ok GraphQL {course(id:"check-2924c1dc2a21"){enrollments{student{email} - refused
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - data
+ok GraphQL mutation {likeCourse(id:"check-2924c1dc2a21"){course{id lik - data
+ok GraphQL mutation {enroll(input:{studentId:18, courseId:"check-2924c - data
+ok GraphQL duplicate userErrors - {'enroll': {'enrollment': None, 'userErrors': [{'code': 'already-enrolled'}]}}
+ok GraphQL {courses(limit:1){id} course(id:"check-2924c1dc2a21"){id en - data
+ok GraphQL public aggregates - 1
+ok GraphQL {me{id role email}} - data
+ok GraphQL {students(limit:1){id email}} - refused
+ok GraphQL {enrollments(limit:1){id student{name email}}} - refused
+ok GraphQL {course(id:"check-2924c1dc2a21"){enrollments{student{email} - refused
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - refused
+ok GraphQL mutation {likeCourse(id:"check-2924c1dc2a21"){course{id lik - data
+ok GraphQL mutation {enroll(input:{studentId:18, courseId:"check-2924c - refused
+ok GraphQL {courses(limit:1){id} course(id:"check-2924c1dc2a21"){id en - data
+ok GraphQL public aggregates - 1
+ok GraphQL {me{id role email}} - data
+ok GraphQL {students(limit:1){id email}} - data
+ok GraphQL {enrollments(limit:1){id student{name email}}} - data
+ok GraphQL {course(id:"check-2924c1dc2a21"){enrollments{student{email} - data
+ok GraphQL {student(id:18){email enrollments{id enrolledAt course{id t - data
+ok GraphQL mutation {likeCourse(id:"check-2924c1dc2a21"){course{id lik - data
+ok GraphQL mutation {enroll(input:{studentId:18, courseId:"check-2924c - data
+ok GraphQL duplicate userErrors - {'enroll': {'enrollment': None, 'userErrors': [{'code': 'already-enrolled'}]}}
+ok GraphQL {students(limit:0){id}} - refused
+ok GraphQL {students(limit:101){id}} - refused
+ok GraphQL {courses(limit:0){id}} - refused
+ok GraphQL {courses(limit:101){id}} - refused
+ok GraphQL {enrollments(limit:0){id}} - refused
+ok GraphQL {enrollments(limit:101){id}} - refused
+ok depth {courses{enrollments{student{enrollments{course{lessons{id} - refused
+ok aliases {f0:courses(limit:1){id} f1:courses(limit:1){id} f2:courses - refused
+ok GraphQL mutation {likeCourse(id:"check-2924c1dc2a21-missing"){cours - data
+ok GraphQL like not found - {'likeCourse': {'course': None, 'userErrors': [{'code': 'course-not-found'}]}}
+ok GraphQL mutation {enroll(input:{studentId:18, courseId:"check-2924c - data
+ok GraphQL enroll not found - {'enroll': {'enrollment': None, 'userErrors': [{'code': 'course-not-found'}]}}
+ok GraphQL mutation {enroll(input:{studentId:19, courseId:"check-2924c - data
+ok GET /lessons/46/position - 200 expected 200
+ok FX independent playback - new member
+ok DELETE /enrollments/33 - 204 expected 204
+ok GET /lessons/46 - 200 expected 200
+ok Enrolled resource read - 46
+ok POST http://localhost:3000/api/chats - 403 expected 403
+ok POST http://localhost:3000/api/chats - 403 expected 403
+ok GET http://localhost:3000/api/chats - 401 expected 401
+ok POST /chats - 422 expected 422 validation-error
+ok POST /chats - 422 expected 422 validation-error
+ok POST /chats - 422 expected 422 validation-error
+ok POST /chats - 403 expected 403 forbidden
+ok POST /chats - 201 expected 201
+ok Tutor lesson bound - 46
+ok POST /chats/3/regenerate - 409 expected 409 chat-conflict
+ok PUT /chats/3 - 200 expected 200
+ok GET /chats/3 - 200 expected 200
+ok Tutor rename - stored
+ok POST /chats/3/messages - 422 expected 422 validation-error
+ok POST /chats/3/messages - 422 expected 422 validation-error
+ok POST /chats/3/messages - 422 expected 422 invalid-data
+ok POST /chats/3/messages - 422 expected 422 invalid-data
+ok POST /chats/3/messages - 422 expected 422 validation-error
+ok POST /chats/3/messages - 422 expected 422 validation-error
+ok POST /chats/3/messages - 422 expected 422 validation-error
+ok GET /chats - 200 expected 200
+ok POST /chats/3/messages - 403 expected 403 forbidden
+ok GET /chats/3 - 200 expected 200
+ok No rejected turns persisted - 0
+ok POST /chats/3/messages - 200 expected 200
+ok Tutor deltas and terminal event - 33
+ok Tutor code and lesson context - 499
+ok GET /chats - 200 expected 200
+ok Owner scoped list - 0
+ok GET /chats/3 - 404 expected 404 chat-not-found
+ok DELETE /chats/3 - 404 expected 404 chat-not-found
+ok PUT /chats/3 - 404 expected 404 chat-not-found
+ok POST /chats/3/messages - 404 expected 404 chat-not-found
+ok POST /chats/3/regenerate - 404 expected 404 chat-not-found
+ok GET /chats - 200 expected 200
+ok Owner scoped list - 0
+ok GET /chats/3 - 404 expected 404 chat-not-found
+ok DELETE /chats/3 - 404 expected 404 chat-not-found
+ok PUT /chats/3 - 404 expected 404 chat-not-found
+ok POST /chats/3/messages - 404 expected 404 chat-not-found
+ok POST /chats/3/regenerate - 404 expected 404 chat-not-found
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 34
+ok GET /chats/3 - 200 expected 200
+ok Regenerate replaces the last answer - 2
+ok POST /chats/3/messages - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok Kazakh learning plan - 257
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/regenerate - 200 expected 200
+ok Tutor deltas and terminal event - 18
+ok POST /chats/3/messages - 429 expected 429 rate-limited
+ok GET /chats/3 - 200 expected 200
+ok Tutor history length - two turns
+ok DELETE /chats/3 - 204 expected 204
+ok GET /chats/3 - 404 expected 404 chat-not-found
+ok POST /chats - 201 expected 201
+ok POST /chats/4/messages - 200 expected 200
+ok Tutor known course citation - 265
+ok DELETE /chats/4 - 204 expected 204
+ok register advisor length 15 - 201 expected 201
+ok register budget length 15 - 201 expected 201
+ok GET /search - 422 expected 422 validation-error
+ok GET /search - 422 expected 422 validation-error
+ok POST /ai/recommend - 422 expected 422 validation-error
+ok POST /ai/recommend - 422 expected 422 validation-error
+ok POST /ai/ask - 422 expected 422 validation-error
+ok POST /ai/ask - 422 expected 422 validation-error
+ok POST /ai/recommend - 200 expected 200
+ok validated recommendations exclude enrollment - ['backend-fastapi', 'character-design', 'cloud-systems']
+ok POST /ai/recommend - 200 expected 200
+ok validated recommendations exclude enrollment - ['web-security', 'ai-video', 'cybersecurity']
+ok GET /search - 200 expected 200
+ok search order and limit - 2
+ok GET /search - 200 expected 200
+ok SQL-like q is plain input - 5
+ok POST /ai/ask - 200 expected 200
+ok no-match RAG - There are no suitable courses in the catalog
+ok POST /ai/ask - 200 expected 200
+ok grounded RAG - 1
+ok GET /search - 200 expected 200
+ok POST /ai/ask - 200 expected 200
+ok POST /ai/recommend - 200 expected 200
+ok GET /search - 200 expected 200
+ok POST /ai/ask - 200 expected 200
+ok POST /ai/recommend - 200 expected 200
+ok GET /search - 200 expected 200
+ok POST /ai/ask - 200 expected 200
+ok POST /ai/recommend - 200 expected 200
+ok GET /search - 200 expected 200
+ok GET /search - 429 expected 429 rate-limited
+ok WS missing - 403
+ok POST /ws/ticket - 200 expected 200
+ok WS foreign origin - 403
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok WS replay - 403
+ok WS ping - pong
+ok POST /courses/check-2924c1dc2a21-5/like - 200 expected 200
+ok WS course.liked - ['type', 'courseId', 'likes']
+ok WS course.liked - ['type', 'courseId', 'likes']
+ok POST /enrollments - 201 expected 201
+ok WS enrollment.created - ['type', 'courseId', 'enrolled']
+ok WS enrollment.created - ['type', 'courseId', 'enrolled']
+ok DELETE /enrollments/34 - 204 expected 204
+ok WS enrollment.deleted - ['type', 'courseId', 'enrolled']
+ok WS enrollment.deleted - ['type', 'courseId', 'enrolled']
+ok PUT /courses/check-2924c1dc2a21-5 - 200 expected 200
+ok WS course.updated - ['type', 'courseId']
+ok WS course.updated - ['type', 'courseId']
+ok DELETE /courses/check-2924c1dc2a21-5 - 204 expected 204
+ok WS course.deleted - ['type', 'courseId']
+ok WS course.deleted - ['type', 'courseId']
+ok POST /ws/ticket - 200 expected 200
+ok WS invalid bytes 16 - 1008
+ok POST /ws/ticket - 200 expected 200
+ok WS invalid bytes 1065 - 1008
+ok POST /ws/ticket - 200 expected 200
+ok WS invalid bytes 6 - 1008
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok POST /ws/ticket - 200 expected 200
+ok WS sixth - 4429
+ok POST /courses/check-2924c1dc2a21-2/lessons - 201 expected 201
+ok PUT /lessons/47/video - 200 expected 200
+ok POST /courses/check-2924c1dc2a21-2/lessons - 201 expected 201
+ok PUT /lessons/48/video - 200 expected 200
+ok POST /courses/check-2924c1dc2a21-2/lessons - 201 expected 201
+ok GET /account/certificates - 200 expected 200
+ok No premature issuance - no lessons completed
+ok GET /account/certificates - 200 expected 200
+ok Parallel completion, draft excluded - [200, 200, 200, 200]
+ok DELETE /certificates/[code] - 204 expected 204
+ok DELETE /lessons/46 - 204 expected 204
+ok GET /courses/check-2924c1dc2a21/progress - 200 expected 200
+ok deleted lesson removed from progress - 0
+ok GET /lessons/46 - 404 expected 404 lesson-not-found
+ok GET /lessons/46/video - 404 expected 404 lesson-not-found
+ok PUT /lessons/46/video - 404 expected 404 lesson-not-found
+ok PUT /lessons/46 - 404 expected 404 lesson-not-found
+ok DELETE /lessons/46 - 404 expected 404 lesson-not-found
+ok PUT /lessons/46/progress - 404 expected 404 lesson-not-found
+ok POST /courses/check-2924c1dc2a21/lessons - 201 expected 201
+ok PUT /lessons/50/video - 200 expected 200
+ok DELETE /enrollments/25 - 204 expected 204
+ok DELETE /enrollments/26 - 204 expected 204
+ok DELETE /enrollments/27 - 204 expected 204
+ok DELETE /enrollments/28 - 204 expected 204
+ok DELETE /enrollments/29 - 204 expected 204
+ok DELETE /courses/check-2924c1dc2a21 - 204 expected 204
+ok GET /lessons/50 - 404 expected 404 lesson-not-found
+ok cleanup courses - 204 expected 204
+ok cleanup courses - 204 expected 204
+ok cleanup courses - 204 expected 204
+ok cleanup courses - 204 expected 204
+619 of 619 as expected

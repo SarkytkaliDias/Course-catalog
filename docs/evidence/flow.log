@@ -1,0 +1,9 @@
+ok admin course + lesson, 415 preserves draft, second request attaches MP4
+ok resource URL persisted on lesson edit
+ok register, server session attributes, favorites add/list/remove
+ok video metadata and supplemental link
+ok Next Route Handler upload and replacement 11731740 bytes, suffix range and reload
+ok protected 206 and position update
+ok Continue link contains 00:03
+ok enrollment required, second window counter, frontend Range, pause, resume, complete
+ok live like + cancellation across windows, cascade cleanup

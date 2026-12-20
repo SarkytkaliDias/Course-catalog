@@ -1,0 +1,11 @@
+ok production bootstrap twice, only first administrator
+ok docs and GraphQL introspection disabled
+2026-12-20 20:31:20,770 WARNING refused status=401 actor=admin@example.com
+ok demo refusal, real admin login, all three live routes without key return 503
+2026-12-20 20:31:20,869 WARNING Index update deferred. Run reindex.py when the service recovers.
+2026-12-20 20:31:20,920 ERROR Request failed: RuntimeError
+2026-12-20 20:31:20,929 ERROR Request failed: ExceptionGroup
+ok failed embedding does not cancel course, failed commit and interrupted stream leave no video files
+2026-12-20 20:31:20,951 WARNING Video missing for lesson 1
+ok missing physical video is a safe 404
+ok 2 malformed provider replies produce ai-bad-response

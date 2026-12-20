@@ -1,0 +1,31 @@
+name: Reproducible defect
+description: Document an observed regression without credentials
+title: "[Bug] "
+body:
+  - type: input
+    id: requirements
+    attributes:
+      label: Requirement IDs and route
+      placeholder: "VID-04, GET /lessons/{id}/video"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include environment, role, seed state and steps. Use synthetic identities.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed behavior
+      description: Remove all tokens, cookies, email addresses and private messages.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Regression test and acceptance criteria
+    validations:
+      required: true

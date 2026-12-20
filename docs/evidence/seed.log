@@ -1,0 +1,48 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001, create catalog tables
+INFO  [alembic.runtime.migration] Running upgrade 0001 -> 0002, add course level
+INFO  [alembic.runtime.migration] Running upgrade 0002 -> 0003, create users
+INFO  [alembic.runtime.migration] Running upgrade 0003 -> 0004, learning
+INFO  [alembic.runtime.migration] Running upgrade 0004 -> 0005, tutor
+2026-12-20 19:30:46,496 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,501 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,505 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,508 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,511 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,515 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,518 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,521 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,524 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,528 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,531 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,533 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,536 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,539 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,542 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,545 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,548 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,551 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,554 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,557 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,559 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 19:30:46,563 INFO AI model=mock-bow-v2 ms=0 tokens=0
+Indexed 22, current 0, deferred 0
+courses, students, logins, lessons, completions, resumes, vectors [22, 8, 4, 40, 1, 1, 22]
+Indexed 0, current 22, deferred 0
+courses, students, logins, lessons, completions, resumes, vectors [22, 8, 4, 40, 1, 1, 22]
+ok second seed, unchanged media keys, 13 previews and 30 lessons with resources
+browser interfaces [('modern-frontend', 0.727607), ('anime-sakuga', 0.242536), ('video-editing', 0.133631), ('digital-art', 0.127)]
+tables queries [('databases-postgresql', 0.707107), ('web-security', 0.294884), ('ai-filmmaking', 0.129099)]
+services endpoints [('backend-fastapi', 0.603023), ('modern-frontend', 0.121268)]
+intrusion defense [('web-security', 0.208514)]
+arctic penguin migration []
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.schemas
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.tables
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.types
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.constraints
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.defaults
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.comments
+No new upgrade operations detected.

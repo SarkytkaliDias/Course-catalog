@@ -1,0 +1,4 @@
+2026-12-20 19:32:56,209 WARNING Database unavailable
+/courses 503 https://example.com/problems/database-unavailable
+2026-12-20 19:32:59,216 WARNING Database unavailable
+/health 503 https://example.com/problems/database-unavailable

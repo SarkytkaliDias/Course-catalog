@@ -1,0 +1,48 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 0001, create catalog tables
+INFO  [alembic.runtime.migration] Running upgrade 0001 -> 0002, add course level
+INFO  [alembic.runtime.migration] Running upgrade 0002 -> 0003, create users
+INFO  [alembic.runtime.migration] Running upgrade 0003 -> 0004, learning
+INFO  [alembic.runtime.migration] Running upgrade 0004 -> 0005, tutor
+2026-12-20 20:26:30,273 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,280 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,284 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,288 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,292 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,295 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,299 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,302 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,306 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,309 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,313 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,318 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,321 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,325 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,329 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,332 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,335 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,339 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,344 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,347 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,351 INFO AI model=mock-bow-v2 ms=0 tokens=0
+2026-12-20 20:26:30,355 INFO AI model=mock-bow-v2 ms=0 tokens=0
+Indexed 22, current 0, deferred 0
+ok 0005 with 40 existing lessons, one fully completed course
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade 0005 -> 0006, profiles_certificates
+Indexed 0, current 22, deferred 0
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.schemas
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.tables
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.types
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.constraints
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.defaults
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.comments
+No new upgrade operations detected.
+ok 0006 preserved source data and media keys, issued one eligible award
+Indexed 0, current 22, deferred 0
+Indexed 0, current 22, deferred 0
+ok two more boots preserved the original code, revocation and progress
